@@ -1,0 +1,27 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.debug
+.Xil/
+
+# Vivado simulation and cache
+zynq_interrupts.cache/
+zynq_interrupts.sim/
+zynq_interrupts.ip_user_files/
+
+# Vivado run outputs (generated, can be rebuilt)
+zynq_interrupts.runs/
+
+# Vitis build artifacts
+vitis_/interrupt_counter/Debug/
+vitis_/interrupt_counter_system/Debug/
+vitis_/RemoteSystemsTempFiles/
+vitis_/.metadata/
+vitis_/IDE.log
+
+# SD card images and large binaries
+*.img
+*.elf
+*.bit
+*.bin
